@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -210,6 +211,7 @@ body{
 }
 </style>
 </head>
+
 <body>
 <div class="wrap">
 
@@ -219,45 +221,42 @@ body{
       <p class="td__overline">Тест-драйв<span class="rdot" aria-hidden="true"></span></p>
       <span class="td__time">7–10 минут</span>
     </div>
+
     <h2 class="td__title">Перепроверь ответ из Главы 1</h2>
-    <p class="td__lead">Вспомни тест‑драйв из первой главы: ты задавал(а) Perplexity рабочий вопрос
-      и получил(а) ответ с источниками. Сейчас проверь этот же ответ по пяти шагам.</p>
+    <p class="td__lead">В первой главе ты отправил запрос в Perplexity и получил ответ со ссылками на источники. Теперь проверь его по пяти шагам. Выбери один важный факт из ответа и последовательно пройди весь алгоритм.</p>
 
     <ol class="td__steps">
       <li class="td__step">
         <span class="td__step-num">01<span class="rdot" aria-hidden="true"></span></span>
-        <p class="td__step-text"><b>Stop.</b> Насколько критична точность этого ответа для твоей работы?</p>
+        <p class="td__step-text"><b>Оцени последствия ошибки.</b> Насколько важно, чтобы выбранный факт был точным? Что может произойти, если информация окажется неверной?</p>
       </li>
       <li class="td__step">
         <span class="td__step-num">02<span class="rdot" aria-hidden="true"></span></span>
-        <p class="td__step-text"><b>Проверь источник.</b> Кликни на 2–3 номера источников в ответе.
-          Оцени по 4 критериям: авторитетность, актуальность, точность, цель.</p>
+        <p class="td__step-text"><b>Оцени надёжность источника.</b> Открой ссылку рядом с выбранным фактом. Проверь авторитетность источника, актуальность, точность, цель публикации и соответствие содержания самому утверждению.</p>
       </li>
       <li class="td__step">
         <span class="td__step-num">03<span class="rdot" aria-hidden="true"></span></span>
-        <p class="td__step-text"><b>Найди второе мнение.</b> Выбери один ключевой факт и найди его
-          в обычном поиске.</p>
+        <p class="td__step-text"><b>Сравни информацию с другими источниками.</b> Найди тот же факт в других материалах. Проверь, совпадают ли данные и независимы ли источники друг от друга.</p>
       </li>
       <li class="td__step">
         <span class="td__step-num">04<span class="rdot" aria-hidden="true"></span></span>
-        <p class="td__step-text"><b>Дойди до первоисточника.</b> Если факт важный — открой оригинал
-          (закон, исследование).</p>
+        <p class="td__step-text"><b>Найди и проверь первоисточник.</b> Если это возможно, открой исходный документ, исследование или официальную статистику. Убедись, что они действительно подтверждают утверждение нейросети.</p>
       </li>
       <li class="td__step">
         <span class="td__step-num">05<span class="rdot" aria-hidden="true"></span></span>
-        <p class="td__step-text"><b>Сохрани ссылку.</b> Зафиксируй URL и дату проверки.</p>
+        <p class="td__step-text"><b>Зафиксируй источники и результаты проверки.</b> Сохрани название и ссылку на материал, автора или организацию, дату публикации и дату проверки.</p>
       </li>
     </ol>
 
     <p class="td__final">
       <span class="td__final-dot" aria-hidden="true"></span>
-      Итог: можно ли доверять ответу? Какие моменты вызвали сомнения?
+      Какой вывод можно сделать после проверки? Что подтвердилось, а что вызвало сомнения?
     </p>
     <textarea class="td__input" id="mainInput"
-      placeholder="Например: ответу можно доверять частично — источники свежие, но один факт не подтвердился…"></textarea>
+      placeholder="Например: факт подтвердился в официальном отчёте, но один из источников оказался устаревшим…"></textarea>
 
     <div class="td__mark">
-      <button class="td__btn" id="doneBtn" type="button">Я попробовал(а)</button>
+      <button class="td__btn" id="doneBtn" type="button">Задание выполнено</button>
       <span class="td__stamp" id="stamp" role="status" hidden>Сделано</span>
     </div>
 
@@ -273,7 +272,7 @@ body{
     </div>
   </section>
 
-  <!-- ============ ПРОДВИНУТЫЙ УРОВЕНЬ (поверх задания 1) ============ -->
+  <!-- ============ ПРОДВИНУТЫЙ УРОВЕНЬ ============ -->
   <section class="td-adv" id="advSec" hidden aria-label="Продвинутый уровень: сравни две точки зрения">
     <button class="td__back" id="backBtn" type="button">← Вернуться к заданию 1</button>
 
@@ -281,47 +280,45 @@ body{
       <p class="td__overline">Продвинутый уровень<span class="rdot" aria-hidden="true"></span></p>
       <span class="td__time">5–7 минут</span>
     </div>
+
     <h2 class="td__title">Сравни две точки зрения</h2>
-    <p class="td__lead">Если хочешь глубже потренировать навык работы с противоречивой информацией —
-      направь в Perplexity промпт по спорной теме:</p>
+    <p class="td__lead">Попробуй применить навыки проверки к теме, по которой существуют разные мнения. Отправь в Perplexity этот запрос:</p>
 
     <div class="td__letter">
       <div class="td__letter-head">
         <p class="td__letter-label">Промпт<span class="rdot" aria-hidden="true"></span></p>
         <button class="td__copy" id="copyBtn" type="button">Скопировать</button>
       </div>
-      <p class="td__prompt-text" id="promptText">Как удалённая работа влияет на продуктивность? Приведи две противоположные точки зрения с источниками и датами.</p>
+      <p class="td__prompt-text" id="promptText">Как удалённая работа влияет на продуктивность сотрудников? Найди исследования и экспертные оценки, представляющие разные точки зрения. Для каждого материала укажи автора или организацию, дату публикации, основные выводы, методику исследования и ссылку на источник. Отделяй результаты исследований от экспертных мнений. Не делай общий вывод, если данные противоречат друг другу.</p>
     </div>
 
     <p class="td__lead" style="margin:0;">Получив ответ:</p>
     <ol class="td__steps">
       <li class="td__step">
         <span class="td__step-num">01<span class="rdot" aria-hidden="true"></span></span>
-        <p class="td__step-text"><b>Открой источники</b> у каждой точки зрения.</p>
+        <p class="td__step-text"><b>Открой источники.</b> Проверь, существуют ли публикации и действительно ли они подтверждают приведённые тезисы.</p>
       </li>
       <li class="td__step">
         <span class="td__step-num">02<span class="rdot" aria-hidden="true"></span></span>
-        <p class="td__step-text"><b>Оцени по 4 критериям:</b> кто авторитетнее, свежее, точнее, объективнее?</p>
+        <p class="td__step-text"><b>Оцени надёжность материалов.</b> Обрати внимание на авторов, даты, методику исследований, доказательства и соответствие содержания заявленным выводам.</p>
       </li>
       <li class="td__step">
         <span class="td__step-num">03<span class="rdot" aria-hidden="true"></span></span>
-        <p class="td__step-text"><b>Найди в обычном поиске</b> ещё один независимый источник по теме.</p>
+        <p class="td__step-text"><b>Сравни данные.</b> Найди независимые материалы по теме. Проверь, совпадают ли результаты и не пересказывают ли источники одну и ту же публикацию.</p>
       </li>
       <li class="td__step">
         <span class="td__step-num">04<span class="rdot" aria-hidden="true"></span></span>
-        <p class="td__step-text"><b>Зафиксируй:</b> где факты совпадают, где расходятся, какой вывод
-          ты сам(а) делаешь.</p>
+        <p class="td__step-text"><b>Сформулируй вывод.</b> Зафиксируй, какие аргументы подтверждаются данными, в чём источники расходятся и каких сведений не хватает для однозначного заключения.</p>
       </li>
     </ol>
 
     <p class="td__final">
       <span class="td__final-dot" aria-hidden="true"></span>
-      Это упражнение учит не искать «одну правду», а видеть спектр мнений и делать взвешенный
-      вывод — навык, который отличает сильную аналитику от поверхностного пересказа.
+      Это упражнение помогает увидеть, что по одной теме могут существовать разные обоснованные позиции. Важно не просто перечислить мнения, а разобраться, на каких данных и аргументах они основаны.
     </p>
 
     <div class="td__mark">
-      <button class="td__btn" id="advBtn" type="button">Я попробовал(а)</button>
+      <button class="td__btn" id="advBtn" type="button">Задание выполнено</button>
       <span class="td__stamp" id="advStamp" role="status" hidden>Сделано</span>
     </div>
   </section>
@@ -396,10 +393,12 @@ body{
       copyBtn.classList.remove('is-done');
     }, 1600);
   }
+
   function fallbackCopy(text){
     var ta = document.createElement('textarea');
     ta.value = text;
-    ta.style.position = 'fixed'; ta.style.opacity = '0';
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
     document.body.appendChild(ta);
     ta.select();
     var ok = false;
@@ -407,6 +406,7 @@ body{
     document.body.removeChild(ta);
     copyDone(ok);
   }
+
   copyBtn.addEventListener('click', function(){
     var text = prompt.textContent.trim();
     if (navigator.clipboard && window.isSecureContext){
